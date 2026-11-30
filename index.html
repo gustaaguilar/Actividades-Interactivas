@@ -134,6 +134,18 @@
   }
   #counter-total { display: inline-block; animation: titilarNumero 1.4s ease-in-out infinite; }
 
+  .ruta{margin:22px 0 6px;border-radius:20px;padding:14px 16px 12px;background:linear-gradient(135deg,rgba(249,115,22,.18),rgba(74,222,128,.10));border:1.5px solid rgba(249,115,22,.45);text-align:center;scroll-margin-top:12px}
+  .ruta-badge{display:inline-block;background:#f97316;color:#0f172a;font-weight:800;font-size:.68rem;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:100px}
+  .ruta-tit{font-size:1.3rem;font-weight:800;margin:6px 0 2px;color:var(--text)}
+  .ruta-sub{font-size:.8rem;color:var(--dim);max-width:640px;margin:0 auto 10px;line-height:1.4}
+  .ruta-pasos{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-width:760px;margin:0 auto}
+  .ruta-p{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 6px;border-radius:14px;text-decoration:none;color:#fff;font-weight:800;font-size:.78rem;line-height:1.2;box-shadow:0 4px 12px var(--shadow);transition:transform .15s}
+  .ruta-p .rp-ico{font-size:1.3rem}.ruta-p small{font-size:.6rem;font-weight:700;opacity:.9}
+  .ruta-p.mate{background:linear-gradient(160deg,#f97316,#c2410c)}.ruta-p.leng{background:linear-gradient(160deg,#ec4899,#be185d)}
+  a.ruta-p:hover{transform:translateY(-3px)}
+  .ruta-p.prox{background:var(--card);color:var(--dim);border:1.5px dashed var(--cbord);box-shadow:none}
+  .ruta-cred{font-size:.66rem;color:var(--dim);margin-top:8px}
+  @media(max-width:560px){.ruta-pasos{grid-template-columns:repeat(3,1fr)}.ruta-p{font-size:.7rem}}
   .fluidez{margin:22px 0 6px;border-radius:20px;padding:18px 16px 14px;background:linear-gradient(135deg,rgba(59,130,246,.16),rgba(250,204,21,.10));border:1.5px solid rgba(96,165,250,.35);text-align:center}
   .fl-badge{display:inline-block;background:#facc15;color:#0f172a;font-weight:800;font-size:.68rem;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:100px}
   .fl-tit{font-size:clamp(1.15rem,4.2vw,1.6rem);font-weight:800;margin:8px 0 4px;color:var(--text)}
@@ -237,7 +249,7 @@
 <div class="counter-banner">
   <div class="counter-inner" id="counter-inner-wrap" style="position:relative;margin-bottom:4px">
     <canvas id="confetti-canvas" style="position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:280px;height:180px;pointer-events:none;z-index:5"></canvas>
-    <span class="counter-num" id="counter-total">241</span>
+    <span class="counter-num" id="counter-total">244</span>
     <span class="counter-label">actividades interactivas disponibles<br><small style="opacity:.6">Primer y Segundo Ciclo &middot; Todas las &aacute;reas</small></span>
   </div>
   
@@ -316,7 +328,7 @@
 
 <div class="novedades">
   <span class="nov-badge">🆕 Nuevo</span>
-  <a class="nov-text" href="primer%20ciclo/leo_oraciones/index.html" style="text-decoration:none"><strong>📖 Leo oraciones</strong> · Lengua 1.° y 2.° grado: leé cada oración y elegí el dibujo que corresponde ›</a>
+  <a class="nov-text" href="#ruta-1ro" style="text-decoration:none"><strong>🎯 Ruta de recuperación 1.er grado</strong> · empieza con 🍑 Los números hasta el 100 (Matemática) · una actividad nueva por día ›</a>
 </div>
 
 <header>
@@ -360,6 +372,19 @@
   <div class="lb-caption">&#x1F4F8; Profe Gustavo Aguilar &middot; Menos prisa, m&aacute;s vida</div>
 </div>
 
+<div class="wrapper"><section class="ruta" id="ruta-1ro">
+  <span class="ruta-badge">🎯 Intensificación · diciembre</span>
+  <div class="ruta-tit">Ruta de recuperación · 1.er grado</div>
+  <div class="ruta-sub">5 actividades interactivas con los saberes de Lengua y Matemática que 1.er grado necesita para pasar de grado. Al terminar, cada chico ve cómo le fue en cada saber y se lo envía a su seño. Se suma una nueva cada día.</div>
+  <div class="ruta-pasos">
+    <a class="ruta-p mate" href="primer%20ciclo/numeros_hasta_100/index.html" target="_blank"><span class="rp-ico">🍑</span>Los números hasta el 100<small>Matemática</small></a>
+    <span class="ruta-p prox"><span class="rp-ico">📖</span>Escucho, leo y comprendo un cuento<small>Lengua · próximamente</small></span>
+    <span class="ruta-p prox"><span class="rp-ico">➕</span>Sumo y resto<small>Matemática · próximamente</small></span>
+    <span class="ruta-p prox"><span class="rp-ico">✏️</span>Escribo palabras y oraciones<small>Lengua · próximamente</small></span>
+    <span class="ruta-p prox"><span class="rp-ico">📐</span>Espacio, figuras, medidas y gráficos<small>Matemática · próximamente</small></span>
+  </div>
+  <div class="ruta-cred">📚 Basadas en los Aprendizajes Base de Lengua y Matemática del portal educativo de la Dirección General de Escuelas de Mendoza</div>
+</section></div>
 <div class="wrapper"><section class="fluidez" id="fluidez">
   <span class="fl-badge">📖 Toda la escuela</span>
   <div class="fl-tit">Fluidez Lectora · Censo y práctica</div>
@@ -448,7 +473,7 @@
   <div class="ciclo-header" id="sec-c1">
     <span class="ciclo-badge">1&deg; Ciclo</span>
     <span class="ciclo-title">Primer Ciclo</span>
-    <span class="ciclo-count" id="cnt-c1">72 paquetes</span>
+    <span class="ciclo-count" id="cnt-c1">75 paquetes</span>
     <div class="ciclo-line"></div>
   </div>
   <div class="cards-grid" id="grid-c1">
@@ -484,6 +509,11 @@
           <span class="card-ico"><svg width="32" height="32" viewBox="0 0 36 36"><path d="M18 9 Q11 5 3 7 V29 Q11 27 18 31 Z" fill="#fff" stroke="#2a9d8f" stroke-width="2" stroke-linejoin="round"/><path d="M18 9 Q25 5 33 7 V29 Q25 27 18 31 Z" fill="#fff" stroke="#2a9d8f" stroke-width="2" stroke-linejoin="round"/><path d="M6 13 H15 M6 17 H15 M6 21 H13" stroke="#e76f51" stroke-width="2" stroke-linecap="round"/><circle cx="26" cy="15" r="3.5" fill="#ffd166"/><path d="M21 25 L25 20 L28 23 L31 19 V26 Z" fill="#8bc34a"/></svg></span>
           <div class="card-name">📖 Leo oraciones</div>
           <span class="card-area" style="background:rgba(255,255,255,.08);color:#4ade80">Lengua · 1° y 2° Grado</span>
+        </a>
+        <a class="card" href="primer%20ciclo/numeros_hasta_100/index.html" target="_blank" data-area="matematica" data-ciclo="c1" data-tooltip="Matemática · 1° Grado · Los números hasta el 100: Ruta de recuperación 1.er grado. Explicación animada del cuadro de números y de las bandejas de diez, completar el cuadro, la cifra que no cambia en filas y columnas, leer y escribir números (teclado numérico), contar bandejas de 10 y sueltos, armar y desarmar números en dieces y unos, anterior y siguiente, series, comparar y ordenar en el camión. 15 pantallas y 63 ejercicios con audio y puntaje; al final muestra cómo le fue en cada saber. Basado en los Aprendizajes Base de Matemática de 1.er grado del portal educativo de la Dirección General de Escuelas de Mendoza.">
+          <span class="card-ico"><svg width="36" height="36" viewBox="0 0 36 36"><rect x="2" y="2" width="32" height="32" rx="6" fill="#f97316"/><path d="M8 8H28V28H8Z M8 14.7H28 M8 21.3H28 M14.7 8V28 M21.3 8V28" stroke="#fff" stroke-width="1.2" fill="none" opacity=".55"/><text x="18" y="23" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="12" fill="#fff">100</text></svg></span>
+          <div class="card-name">🍑 Los números hasta el 100</div>
+          <span class="card-area" style="background:rgba(255,255,255,.08);color:#f97316">Matemática · 1° Grado</span>
         </a>
         <a class="card" href="primer%20ciclo/cubierta_y_alimentacion/index.html" target="_blank" data-area="ambiente" data-ciclo="c1" data-tooltip="Ambiente, Cultura y Tecnología · 1er grado · Los animales: su cubierta y su alimentación: narración con manito sobre pelos, lana, plumas, escamas y piel desnuda, clasificar 10 animales según lo que cubre su cuerpo, unir con flechas, sombras, memotest, el cuento «Planes de los animales» y qué llevó cada uno en su lonchera, herbívoros, carnívoros y omnívoros, unir cada animal con su comida, jugamos al entrometido, los carnívoros del bosque y el afiche con los personajes del cuento. 13 pantallas con audio y puntaje.">
           <span class="card-ico"><svg width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#ffa94d"/><text x="18" y="24" text-anchor="middle" font-size="18">🦜</text></svg></span>
