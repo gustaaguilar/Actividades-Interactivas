@@ -69,7 +69,6 @@ window.DATOS = {
   "pa_n2": "En el desarrollo pasa un problema. ¡La pelota cae en la acequia!",
   "pa_n3": "En el final se resuelve el problema. El señor le devuelve la pelota a Mía.",
   "pa_instr": "Mirá el dibujo. ¿Es el inicio, el desarrollo o el final del cuento?",
-  "pa_q": "¿Qué parte del cuento es?",
   "pa_ok1": "¡Muy bien! Es el inicio: conocemos a Mía y a Tito en la plaza.",
   "pa_ok3": "¡Muy bien! Es el desarrollo: el señor ayuda a sacar la pelota.",
   "pa_ok4": "¡Muy bien! Es el final: Mía recupera su pelota.",
@@ -472,7 +471,7 @@ window.DATOS = {
    "items": [
     {
      "pregunta": "¿Qué parte del cuento es?",
-     "audioQ": "pa_q",
+     "audioQ": null,
      "visual": {
       "tipo": "img",
       "src": "img/escena1.jpg"
@@ -487,7 +486,7 @@ window.DATOS = {
     },
     {
      "pregunta": "¿Qué parte del cuento es?",
-     "audioQ": "pa_q",
+     "audioQ": null,
      "visual": {
       "tipo": "img",
       "src": "img/escena3.jpg"
@@ -502,7 +501,7 @@ window.DATOS = {
     },
     {
      "pregunta": "¿Qué parte del cuento es?",
-     "audioQ": "pa_q",
+     "audioQ": null,
      "visual": {
       "tipo": "img",
       "src": "img/escena4.jpg"

@@ -60,7 +60,7 @@ button{font-family:inherit}
 .opcion.err{background:#fee2e2;border-color:#dc2626;color:#991b1b;animation:sacude .35s}
 .opcion.apagada{opacity:.3}
 .progreso{display:flex;gap:6px}.pt{width:12px;height:12px;border-radius:50%;background:#e2e8f0}.pt.hecho{background:var(--ver)}.pt.actual{background:var(--nar2)}
-.escena{max-height:100%;max-width:100%;border-radius:16px;object-fit:contain;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.escena{max-height:56vh;max-width:100%;width:auto;height:auto;border-radius:16px;object-fit:contain;box-shadow:0 6px 16px rgba(0,0,0,.12)}
 @keyframes sacude{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
 .sacude{animation:sacude .35s 2}
 .titila{animation:titila 1s infinite;position:relative;z-index:2}
@@ -167,6 +167,9 @@ button{font-family:inherit}
 .opcion.con-img{display:flex;flex-direction:column;align-items:center;gap:2px;padding:.6vh .4vw;font-size:clamp(15px,2.8vh,22px)}
 .opcion.con-img img{width:100%;max-height:17vh;object-fit:contain;pointer-events:none}
 @media (orientation:portrait){.opcion.con-img img{max-height:12vh}}
+/* altura de las escenas en vh: con % algunos celulares las dejaban en 0 */
+@media (orientation:portrait){.escena{max-height:38vh}}
+.opciones.cortas.n3 .opcion{min-width:0;padding-left:2px;padding-right:2px;font-size:clamp(15px,4.4vw,26px)}
 .escena.chica{max-height:34vh}
 @media (orientation:portrait){.escena.chica{max-height:24vh}}
 .fila-imgs{display:flex;gap:1vw;justify-content:center;flex-wrap:wrap}.fila-imgs img{max-height:30vh;max-width:45%;border-radius:12px}
